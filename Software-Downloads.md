@@ -16,6 +16,12 @@ Microsoft .NET Framework 4.5.2
   https://www.microsoft.com/en-us/download/details.aspx?id=30653 (4.5)  
   https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
 
+At command prompt ("cmd")
+go to Documents folder, and create a folder "iot", or whatever you'd like to call it.
+"cd folder" and type:
+git clone https://github.com/panique/vagrant-lamp-bootstrap.git
+
+
 ---
 
 
