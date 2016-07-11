@@ -7,7 +7,7 @@ VirtualBox
   https://www.virtualbox.org/wiki/Downloads
   
 Vagrant  
-  https://www.vagrantup.com/downloads.htm
+  https://www.vagrantup.com/downloads.html
 
 Toad for MySQL  
   http://software.dell.com/products/toad-for-mysql/
@@ -29,6 +29,6 @@ Microsoft Visual C++ 2013 Redistributable Package (x86 or x64)
 PuTTY SSH  
   ftp://ftp.chiark.greenend.org.uk/users/sgtatham/putty-latest/x86/putty.exe
   
-l
+
   
   https://www.dev-metal.com/super-simple-vagrant-lamp-stack-bootstrap-installable-one-command/
