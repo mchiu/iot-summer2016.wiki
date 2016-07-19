@@ -15,18 +15,18 @@ sudo ln -s /etc/apache2/sites-available/020-week2.conf 020-week2.conf
 sudo vi 020-week2.conf
 
 Your file should look like this:  
-<VirtualHost *:80>  
-    DocumentRoot "/var/www/html/week2/public/sample"  
-    <Directory "/var/www/html/week2/public/sample">  
-        AllowOverride All  
-        Require all granted  
-    </Directory>  
-</VirtualHost>  
+`<VirtualHost *:80>`  
+    `  DocumentRoot "/var/www/html/week2/public/sample"`  
+    `  <Directory "/var/www/html/week2/public/sample">`  
+        `  AllowOverride All`  
+        `  Require all granted`  
+    `  </Directory>`  
+`</VirtualHost>`   
 
 sudo apachectl graceful
 
 go to [http://192.168.33.22](http://192.168.33.22), and you should get a page that says:  
-    It works!
-    Mike put this here
+    It works!  
+    Mike put this here  
 
     Have fun with Slim framework in MVC way!
