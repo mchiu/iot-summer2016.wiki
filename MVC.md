@@ -7,21 +7,21 @@ In Week 1, I suggested using a PHP Framework. I will be using the [Slim Framewor
 
 To get the code to work, you'll have to configure some things on your Linux box. So, you'll need to do _vagrant ssh_ for this. Basically, you will just need to make a new Apache configuration file.
 
-cd /etc/apache2/sites-available
-sudo cp 000-default.conf 020-week2.conf
-cd ../sites-enabled
-sudo rm 000-default.conf
-sudo ln -s /etc/apache2/sites-available/020-week2.conf 020-week2.conf
+cd /etc/apache2/sites-available  
+sudo cp 000-default.conf 020-week2.conf  
+cd ../sites-enabled  
+sudo rm 000-default.conf  
+sudo ln -s /etc/apache2/sites-available/020-week2.conf 020-week2.conf  
 sudo vi 020-week2.conf
 
-Your file should look like this:
-<VirtualHost *:80>
-    DocumentRoot "/var/www/html/week2/public/sample"
-    <Directory "/var/www/html/week2/public/sample">
-        AllowOverride All
-        Require all granted
-    </Directory>
-</VirtualHost>
+Your file should look like this:  
+<VirtualHost *:80>  
+    DocumentRoot "/var/www/html/week2/public/sample"  
+    <Directory "/var/www/html/week2/public/sample">  
+        AllowOverride All  
+        Require all granted  
+    </Directory>  
+</VirtualHost>  
 
 sudo apachectl graceful
 
