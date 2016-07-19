@@ -3,7 +3,7 @@ For your development work, it's very important to know where your Vagrant instal
 - boostrap.sh #file  
 - myproject #directory  
 
-In Week 1, I suggested using a PHP Framework. I will be using the [Slim Framework](http://www.slimframework.com/). I have some example code that sets up the MVC structure for you. You can download my [week2.tgz](https://drive.google.com/open?id=0B4cMDMV646U0NS12SkVnUldIbmc) for the Slimvc example. Extract the file into the same directory as the _Vagrantfile_ mentioned above.
+In Week 1, I suggested using a PHP Framework. I will be using the [Slim Framework](http://www.slimframework.com/). I have some example code that sets up the MVC structure for you. You can download my [week2.tgz](https://drive.google.com/open?id=0B4cMDMV646U0NS12SkVnUldIbmc) for the [Slimvc](https://github.com/zacao/slimvc) example. Extract the file into the same directory as the _Vagrantfile_ mentioned above.
 
 To get the code to work, you'll have to configure some things on your Linux box. So, you'll need to do _vagrant ssh_ for this. Basically, you will just need to make a new Apache configuration file.
 
@@ -36,3 +36,6 @@ go to [http://192.168.33.22](http://192.168.33.22), and you should get a page th
 mysqladmin -uroot -p create sample  
 mysql -uroot -p sample < /var/www/html/week2/apps/sample/sql/sample.sql
 
+## Test ##
+[http://192.168.33.22/v1/programmers](http://192.168.33.22/v1/programmers)  
+[http://192.168.33.22/v1/programmers/0000000004](http://192.168.33.22/v1/programmers/0000000004)  
