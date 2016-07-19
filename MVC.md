@@ -7,6 +7,7 @@ In Week 1, I suggested using a PHP Framework. I will be using the [Slim Framewor
 
 To get the code to work, you'll have to configure some things on your Linux box. So, you'll need to do _vagrant ssh_ for this. Basically, you will just need to make a new Apache configuration file.
 
+## Apache Configuration ##
 cd /etc/apache2/sites-available  
 sudo cp 000-default.conf 020-week2.conf  
 cd ../sites-enabled  
@@ -30,3 +31,8 @@ go to [http://192.168.33.22](http://192.168.33.22), and you should get a page th
     Mike put this here  
 
     Have fun with Slim framework in MVC way!
+
+## Database Setup ##
+mysqladmin -uroot -p create sample  
+mysql -uroot -p sample < /var/www/html/week2/apps/sample/sql/sample.sql
+
