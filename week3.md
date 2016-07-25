@@ -1,3 +1,5 @@
 [Slides](https://drive.google.com/open?id=1Mrb42l9ECL8YieJamlAz9CELfBHGJiCIyAQMiyBjNWU)
 
 [download these test files](https://drive.google.com/open?id=0B4cMDMV646U0WjladVBxY0dXOXc) for a Slim Framework setup and example REST services.
+
+If you are using Chrome, you will want to install the "Postman" add-on. Postman is a REST browser for testing testing REST services.
