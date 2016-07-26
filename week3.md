@@ -6,4 +6,5 @@
 If you are using Chrome, you will want to install the "Postman" add-on. Postman is a REST browser for testing testing REST services.
 
 # Google Maps
-[Get an API Key](https://developers.google.com/maps/documentation/javascript/get-api-key)
+[Get an API Key](https://developers.google.com/maps/documentation/javascript/get-api-key)  
+[how to draw circles on maps](https://developers.google.com/maps/documentation/javascript/examples/circle-simple)
