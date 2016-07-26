@@ -10,3 +10,5 @@ If you are using Chrome, you will want to install the "Postman" add-on. Postman 
 [Google Maps API Documentation] (https://developers.google.com/maps/documentation/)  
 [how to draw circles on maps](https://developers.google.com/maps/documentation/javascript/examples/circle-simple)  
 [how to add an info window to a marker](https://developers.google.com/maps/documentation/javascript/examples/infowindow-simple)  
+[** Fancy Air Quality Index Visual Map **] (http://aqicn.org/map/northamerica/#@g/33.7924/-118.1752/9z)  
+[** Fancy Air Quality Index Visual Map - detailed view **] (http://aqicn.org/city/losangeles/glendora-laurel/)
