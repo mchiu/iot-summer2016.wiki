@@ -22,3 +22,8 @@ The Web Team is in charge of managing the stored data, and this includes saving 
 
 # Google Charts  
 [Google Charts API Documentation] (https://developers.google.com/chart/)  
+
+
+
+       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script> 
+       <script src="http://ajax.aspnetcdn.com/ajax/jquery.validate/1.15.0/jquery.validate.js"></script> 
