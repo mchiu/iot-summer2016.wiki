@@ -1,6 +1,3 @@
-https://docs.google.com/presentation/d/1S4LxXj2FzRkKu8OvfMwgb8h97xXMtlwZakh6-w_kYqU/edit?usp=sharing
-
-
 ##Software Downloads
 Git  
   https://git-scm.com/downloads
@@ -11,35 +8,29 @@ VirtualBox
 Vagrant  
   https://www.vagrantup.com/downloads.html
 
-Toad for MySQL  
-  http://software.dell.com/products/toad-for-mysql/
-
-Microsoft .NET Framework 4.5.2  
-  https://www.microsoft.com/en-us/download/details.aspx?id=30653 (4.5)  
-  https://www.microsoft.com/en-us/download/details.aspx?id=42642 (4.5.2)
-
-At command prompt ("cmd")
-go to Documents folder, and create a folder "iot", or whatever you'd like to call it.
-"cd folder" and type:
-git clone https://github.com/panique/vagrant-lamp-bootstrap.git
-
-
----
-
-
-MySQL Workbench  
+MySQL Workbench (optional)
   https://dev.mysql.com/downloads/workbench/
 
+Install Git, Vagrant, and VirtualBox.  
 
-  
+Load "git bash" application. Change directories to wherever you'd like to do your programming work. If you want to do it in your Documents directory, you might type this:
+"cd c:\Users\whoever\Documents   
 
+Then type the following to download some files into a new "webprogramming" directory:
+git clone https://github.com/panique/vagrant-lamp-bootstrap.git webprogramming
 
-Microsoft Visual C++ 2013 Redistributable Package (x86 or x64)  
-  https://www.microsoft.com/en-us/download/details.aspx?id=40784
-  
-PuTTY SSH  
-  ftp://ftp.chiark.greenend.org.uk/users/sgtatham/putty-latest/x86/putty.exe
-  
+change directories to the webprogramming:  
+"cd webprogramming"  
 
-  
+Start vagrant:  
+"vagrant up"  
+
+SSH to VM:
+"vagrant ssh"
+
+Quit out of VM:  
+Ctrl-D  
+
+Shut down Vagrant  
+"vagrant halt"  
   https://www.dev-metal.com/super-simple-vagrant-lamp-stack-bootstrap-installable-one-command/
